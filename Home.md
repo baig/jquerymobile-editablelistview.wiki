@@ -1,0 +1,1 @@
+**`data-editable`**: A boolean value required on the `ul` tag with `data-role="listview"` for the list to be initialized as an editable listview.
