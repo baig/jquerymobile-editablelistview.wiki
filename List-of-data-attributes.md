@@ -1,10 +1,36 @@
-1. **`data-editable`**: A boolean value required on the `ul` tag with `data-role="listview"` for the list to be initialized as an editable Listview.
+# Editable Listview specific data attributes
 
-2. **`data-editable-type`**: Indicates the type of the editable listview. The value can either be `simple` or `complex`. Simple Editable Listview has only one value per list item. Complex Editable Listview can have multiple values per list item and user is required to provide a custom form for entry of new list items. Default value is `simple`.
+## **`data-editable`**
 
-3. **`data-editable-form`**: ID of the form to be used for the complex type. This value is required if `data-editable-type` is `complex`.
+Type: Boolean
+Default: `false`
+
+Required on the `ul` tag along with `data-role="listview"` for the list to be initialized as an [Editable Listview](http://baig.github.io/jquerymobile-editablelistview/).
+
+## **`data-editable-type`**
+
+Type: String
+Default: `"simple"`
+Possible values: `"simple"` | `"complex"`
+
+Indicates the type of the editable listview.
+
+* Simple Editable Listview has only one value per list item.
+
+* Complex Editable Listview can have multiple values per list item and user is required to provide a custom form for entry of new list items.
+
+## **`data-editable-form`**
+
+Type: String
+
+ID of the form to be used for the complex type. This value is required if `data-editable-type` is `complex`.
     
-4. **`data-title`**: Title of the list when the list has at least one item to show. Default value is `View list items`.
+## **`data-title`**:
+
+Type: String
+Default: `"View list items"`
+
+Title of the list when the list has at least one item to show.
     
 5. **`data-empty-title`**: Title of the list when the lis tis empty. Default value is `No items to view`.
     
