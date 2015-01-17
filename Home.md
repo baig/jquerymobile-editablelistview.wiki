@@ -1,3 +1,5 @@
-[[List of data attibutes]]
+[[List of data attributes]]
+
 [[API|Public API]]
+
 [[Events]]
