@@ -1,5 +1,5 @@
 [Attributes You *should* specify](#attributes-you-should-specify)
-- [1data-editable1](#data-editable)
+- [`data-editable`](#data-editable)
 - [**data-editable-type**](#data-editable-type)
 - [**`data-item-name`**](#data-item-name)
 - [**`data-title`**](#data-title)
