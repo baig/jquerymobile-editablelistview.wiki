@@ -1,4 +1,4 @@
-[[data-editable]]
+[data-editable](#data-editable)
 
 [data-editable-type]
 
