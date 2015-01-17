@@ -2,7 +2,7 @@
 
 ## **`data-editable`**
 
-**Type:** `[Boolean]`[bool]
+**Type:** [Boolean][bool]
 
 **Default:** `false`
 
