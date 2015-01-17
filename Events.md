@@ -39,7 +39,7 @@ Triggered when you come out of the Edit mode.
   }
   ```
 
-Remember "event name is the lowercase concatenation of the widget name and type" as documented [here][trigger]. So the event name in this case would be __"listviewchange"__ unless you specify a different namespace in `$.mobile.ns`.
+Remember "event name is the lowercase concatenation of the widget name and type" as documented [here][trigger]. So the event name in this case would be __"listviewchange"__ unless you specify a different namespace using `$.mobile.ns`.
 
 
 [event]: http://api.jquery.com/Types/#Event
