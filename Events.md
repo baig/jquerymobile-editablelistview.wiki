@@ -2,23 +2,40 @@
 
 Triggered when you come out of the Edit mode.
  
-* event
-
-  Type: [Event][event]
+* **event:** [Event][event]
 
   The original event object.
 
-* data
-
-  Type: [Object][object]
+* **data:** [Object][object]
 
   The data object associated with this event and contains the following information.
 
   ```javascript
   { 
-    items: // all the items in the list (Array of Strings in case of simple type; Array of Objects in case of complex type),
-    added: // items inserted in the current edit session (String in case of simple type; ),
-    length: // size of array
+    /* All the items in the list
+     * 
+     * Array of Strings when "data-item-name"
+     * is not specified for simple type
+     * 
+     * Array of Objects in case of complex type
+     * and when "data-item-name" is specified for
+     * the simple type
+     */
+    items: ["Apple", "Banana", "Orange", "Mango"],
+    
+    /* Only item(s) inserted in the current edit session
+     * 
+     * Array of Strings when "data-item-name"
+     * is not specified for simple type
+     * 
+     * Array of Objects in case of complex type
+     * and when "data-item-name" is specified for
+     * the simple type
+     */
+    added: ["Orange", "Mango"],
+    
+    /* Size of the list */
+    length: 4
   }
   ```
 
