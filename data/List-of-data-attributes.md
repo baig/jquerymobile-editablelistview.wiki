@@ -9,23 +9,23 @@
   - [**`data-editable-form`**](#data-editable-form)
   - [**`data-title`**](#data-title)
   - [**`data-empty-title`**](#data-empty-title)
-  - [**`data-add-label`**](#data-add-label)
-  - [**`data-add-icon`**](#data-add-icon)
-  - [**`data-edit-label`**](#data-edit-label)
-  - [**`data-edit-icon`**](#data-edit-icon)
-  - [**`data-done-label`**](#data-done-label)
-  - [**`data-done-icon`**](#data-done-icon)
-- [Attributes you *can* specify](#attributes-you-can-specify)
-  - [**`data-item-icon`**](#data-item-icon)
   - [**`data-collapsed`**](#data-collapsed)
-  - [**`data-collapsed-icon`**](#data-collapsed-icon)
-  - [**`data-expanded-icon`**](#data-expanded-icon)
   - [**`data-enhanced`**](#data-enhanced)
 - [Attributes only for *complex* type](#attributes-only-for-complex-type)
   - [**`data-item-template`**](#data-item-template)
     - [%%](#%%)
   - [**`data-add-button`**](#data-add-button)
   - [**`data-clear-button`**](#data-clear-button)
+- [Customizing icons and labels](#customizing-icons-and-labels)
+  - [**`data-item-icon`**](#data-item-icon)
+  - [**`data-add-label`**](#data-add-label)
+  - [**`data-add-icon`**](#data-add-icon)
+  - [**`data-edit-label`**](#data-edit-label)
+  - [**`data-edit-icon`**](#data-edit-icon)
+  - [**`data-done-label`**](#data-done-label)
+  - [**`data-done-icon`**](#data-done-icon)
+  - [**`data-collapsed-icon`**](#data-collapsed-icon)
+  - [**`data-expanded-icon`**](#data-expanded-icon)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -84,7 +84,67 @@ Title of the list when it contains at least one item.
 **Default:** `"No items to view"`
 
 Title of the list when it is empty.
-    
+
+## **`data-collapsed`**
+
+**Type:** [Boolean][bool]
+
+**Default:** `true`
+
+Indicating whether the list will be collapsed or not when initialized.
+
+## **`data-enhanced`**
+
+**Type:** [Boolean][bool]
+
+**Default:** `false` 
+
+Indicating whether the DOM has already been enhanced or not. If so, then all the required DOM structure along with relevant CSS classes and corresponding data attributes must be specified.
+
+
+
+# Attributes only for *complex* type
+
+Following data attributes can only be specified when `data-editable-type` is `"complex"`.
+
+## **`data-item-template`**
+
+**Type:** [String][htmlstr]
+
+HTML string to be used to render list item. Use `%%` as a placeholder for the value.
+
+```H
+data-item-template="<h3><span id='fruitName'>%%</span></h3>"
+```
+
+## **`data-add-button`**
+
+**Type:** [Boolean][bool]
+
+**Default:** `true` 
+
+Indicates the button to insert the new list items in complex type.
+
+## **`data-clear-button`**
+
+**Type:** [Boolean][bool]
+
+**Default:** `true` 
+
+Indicates the button to clear input fields in the form in complex type.
+
+
+
+# Customizing icons and labels
+
+## **`data-item-icon`**
+
+**Type:** [Boolean][bool]
+
+**Default:** `false`
+
+A boolean value indicating whether to show default `carat-r` icon for list items.
+
 ## **`data-add-label`**
 
 **Type:** [String][str]
@@ -137,26 +197,6 @@ Available Icons: see [this][icons] page
 
 Icon of the button when the list is in **edit** mode empty. See [this](http://api.jquerymobile.com/icons/) page for the list of available icons.
 
-# Attributes you *can* specify
-
-Optional data attributes that you can use to customize the listview.
-
-## **`data-item-icon`**
-
-**Type:** [Boolean][bool]
-
-**Default:** `false`
-
-A boolean value indicating whether to show default `carat-r` icon for list items.
-
-## **`data-collapsed`**
-
-**Type:** [Boolean][bool]
-
-**Default:** `true`
-
-Indicating whether the list will be collapsed or not when initialized.
-    
 ## **`data-collapsed-icon`**
 
 **Type:** [String][str]
@@ -172,44 +212,6 @@ Icon next to list title when the list is collapsed. See [this][icons] page for t
 **Default:** `"carat-d"`
 
 Icon next to list title when the list is expanded. See [this][icons] page for the list of available icons.
-
-## **`data-enhanced`**
-
-**Type:** [Boolean][bool]
-
-**Default:** `false` 
-
-Indicating whether the DOM has already been enhanced or not. If so, then all the required DOM structure along with relevant CSS classes and corresponding data attributes must be specified.
-
-# Attributes only for *complex* type
-
-Following data attributes can only be specified when `data-editable-type` is `"complex"`.
-
-## **`data-item-template`**
-
-**Type:** [String][htmlstr]
-
-HTML string to be used to render list item. Use `%%` as a placeholder for the value.
-
-```H
-data-item-template="<h3><span id='fruitName'>%%</span></h3>"
-```
-
-## **`data-add-button`**
-
-**Type:** [Boolean][bool]
-
-**Default:** `true` 
-
-Indicates the button to insert the new list items in complex type.
-
-## **`data-clear-button`**
-
-**Type:** [Boolean][bool]
-
-**Default:** `true` 
-
-Indicates the button to clear input fields in the form in complex type.
 
 
 [icons]: http://api.jquerymobile.com/icons/
