@@ -46,6 +46,8 @@ Title of the list when it contains at least one item.
 
 Title of the list when it is empty.
 
+# Attributes you *can* specify
+
 ## **`data-collapsed`**
 
 **Type:** [Boolean][bool]
