@@ -152,16 +152,32 @@ Following data attributes can only be specified when `data-editable-type` is `"c
 
 ## **`data-item-template`**
 
+**Type:** [String][htmlstr]
+
 HTML string to be used to render list item. Use `%%` as a placeholder for the value.
 
+```H
+data-item-template="<h3><span id='fruitName'>%%</span></h3>"
+```
+
 ## **`data-add-button`**
+
+**Type:** [Boolean][bool]
+
+Default: `true` 
 
 Indicates the button to insert the new list items in complex type.
 
 ## **`data-clear-button`**
 
+**Type:** [Boolean][bool]
+
+Default: `true` 
+
 Indicates the button to clear input fields in the form in complex type.
+
 
 [icons]: http://api.jquerymobile.com/icons/
 [bool]: http://api.jquery.com/Types/#Boolean
 [str]: http://api.jquery.com/Types/#String
+[htmlstr]: http://api.jquery.com/Types/#htmlString
