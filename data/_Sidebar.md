@@ -1,4 +1,4 @@
-[[_TOC_]]
+[[TOC]]
 
 [data-editable](#data-editable)
 
