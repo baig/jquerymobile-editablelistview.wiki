@@ -16,7 +16,7 @@ Required on the `ul` tag along with `data-role="listview"` for the list to be in
 
 **Possible values:** `"simple"` | `"complex"`
 
-Indicates the type of the editable listview.
+Indicates the type of the editable listview to initialize.
 
 * Simple Editable Listview has only one value per list item.
 
@@ -78,9 +78,9 @@ ID of the form to be used for the complex type. This value is required if `data-
 
 ## **`data-item-template`**
 
-**Type:** [String][htmlstr]
+**Type:** [htmlString][htmlstr]
 
-HTML string to be used to render list item. Use `%%` as a placeholder for the value.
+HTMLString used for rendering the list item. Use `%%` as a placeholder for the value and wrap it with `<span>` having `data-item-name` as the `id`.
 
 ```H
 data-item-template="<h3><span id='fruitName'>%%</span></h3>"
@@ -90,7 +90,7 @@ data-item-template="<h3><span id='fruitName'>%%</span></h3>"
 
 **Type:** [Boolean][bool]
 
-**Default:** `true` 
+**Value:** can only be `true`
 
 Indicates the button to insert the new list items in complex type.
 
@@ -98,7 +98,7 @@ Indicates the button to insert the new list items in complex type.
 
 **Type:** [Boolean][bool]
 
-**Default:** `true` 
+**Value:** can only be `true` 
 
 Indicates the button to clear input fields in the form in complex type.
 
