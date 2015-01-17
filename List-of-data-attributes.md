@@ -2,17 +2,17 @@
 
 ## **`data-editable`**
 
-Type: Boolean
+**Type:** `[Boolean][bool]`
 
-Default: `false`
+**Default:** `false`
 
 Required on the `ul` tag along with `data-role="listview"` for the list to be initialized as an [Editable Listview](http://baig.github.io/jquerymobile-editablelistview/).
 
 ## **`data-editable-type`**
 
-Type: String
+**Type:** `[String][str]`
 
-Default: `"simple"`
+**Default:** `"simple"`
 
 Possible values: `"simple"` | `"complex"`
 
@@ -24,7 +24,7 @@ Indicates the type of the editable listview.
 
 ## **`data-item-name`**
 
-Type: String
+**Type:** `[String][str]`
 
 The name of the variable to hold the value of input fields of the linked form.
 
@@ -163,3 +163,5 @@ Indicates the button to insert the new list items in complex type.
 Indicates the button to clear input fields in the form in complex type.
 
 [icons]: http://api.jquerymobile.com/icons/
+[bool]: http://api.jquery.com/Types/#Boolean
+[str]: http://api.jquery.com/Types/#String
