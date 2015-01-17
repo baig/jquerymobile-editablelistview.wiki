@@ -10,11 +10,11 @@ Required on the `ul` tag along with `data-role="listview"` for the list to be in
 
 ## **`data-editable-type`**
 
-**Type:** `[String][str]`
+**Type:** [String][str]
 
 **Default:** `"simple"`
 
-Possible values: `"simple"` | `"complex"`
+**Possible values:** `"simple"` | `"complex"`
 
 Indicates the type of the editable listview.
 
@@ -24,7 +24,7 @@ Indicates the type of the editable listview.
 
 ## **`data-item-name`**
 
-**Type:** `[String][str]`
+**Type:** [String][str]
 
 The name of the variable to hold the value of input fields of the linked form.
 
@@ -36,7 +36,7 @@ ID of the form to be used for the complex type. This value is required if `data-
     
 ## **`data-title`**
 
-Type: String
+**Type:** [String][str]
 
 Default: `"View list items"`
 
@@ -44,7 +44,7 @@ Title of the list when it contains at least one item.
     
 ## **`data-empty-title`**
 
-Type: String
+**Type:** [String][str]
 
 Default: `"No items to view"`
 
@@ -52,7 +52,7 @@ Title of the list when it is empty.
     
 ## **`data-add-label`**
 
-Type: String
+**Type:** [String][str]
 
 Default: `"Add"`
 
@@ -60,7 +60,7 @@ Label of the button in the title header when the list is empty.
     
 ## **`data-add-icon`**
 
-Type: String
+**Type:** [String][str]
 
 Default: `"plus"`
 
@@ -68,7 +68,7 @@ Icon of the button when the list is empty. See [this][icons] page for the list o
 
 ## **`data-edit-label`**
 
-Type: String
+**Type:** [String][str]
 
 Default: `"Edit"`
 
@@ -76,7 +76,7 @@ Label of the Edit button.
     
 ## **`data-edit-icon`**
 
-Type: String
+**Type:** [String][str]
 
 Default: `"edit"`
 
@@ -86,7 +86,7 @@ Icon of the button when the list is not empty.
 
 ## **`data-done-label`**
 
-Type: String
+**Type:** [String][str]
 
 Default: `"Done"`
 
@@ -94,7 +94,7 @@ Label of the button when the list is in edit mode.
     
 ## **`data-done-icon`**
 
-Type: String
+**Type:** [String][str]
 
 Default: `"check"`
 
@@ -108,7 +108,7 @@ Optional data attributes that you can use to customize the listview.
 
 ## **`data-item-icon`**
 
-Type: Boolean
+**Type:** [Boolean][bool]
 
 Default: `false`
 
@@ -116,7 +116,7 @@ A boolean value indicating whether to show default `carat-r` icon for list items
 
 ## **`data-collapsed`**
 
-Type: Boolean
+**Type:** [Boolean][bool]
 
 Default: `true`
 
@@ -124,7 +124,7 @@ Indicating whether the list will be collapsed or not when initialized.
     
 ## **`data-collapsed-icon`**
 
-Type: String
+**Type:** [String][str]
 
 Default: `"carat-r"`
 
@@ -132,7 +132,7 @@ Icon next to list title when the list is collapsed. See [this][icons] page for t
     
 ## **`data-expanded-icon`**
 
-Type: String
+**Type:** [String][str]
 
 Default: `"carat-d"`
 
@@ -140,7 +140,7 @@ Icon next to list title when the list is expanded. See [this][icons] page for th
 
 ## **`data-enhanced`**
 
-Type: Boolean
+**Type:** [Boolean][bool]
 
 Default: `false` 
 
