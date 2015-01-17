@@ -26,11 +26,15 @@ Indicates the type of the editable listview.
 
 **Type:** [String][str]
 
+**Default:** `""`
+
 The name of the variable to hold the value of input fields of the linked form.
 
 ## **`data-editable-form`**
 
-Type: String
+**Type:** [String][str]
+
+**Default:** `""`
 
 ID of the form to be used for the complex type. This value is required if `data-editable-type` is `complex`.
     
@@ -38,7 +42,7 @@ ID of the form to be used for the complex type. This value is required if `data-
 
 **Type:** [String][str]
 
-Default: `"View list items"`
+**Default:** `"View list items"`
 
 Title of the list when it contains at least one item.
     
@@ -46,7 +50,7 @@ Title of the list when it contains at least one item.
 
 **Type:** [String][str]
 
-Default: `"No items to view"`
+**Default:** `"No items to view"`
 
 Title of the list when it is empty.
     
@@ -54,7 +58,7 @@ Title of the list when it is empty.
 
 **Type:** [String][str]
 
-Default: `"Add"`
+**Default:** `"Add"`
 
 Label of the button in the title header when the list is empty.
     
@@ -62,7 +66,7 @@ Label of the button in the title header when the list is empty.
 
 **Type:** [String][str]
 
-Default: `"plus"`
+**Default:** `"plus"`
 
 Icon of the button when the list is empty. See [this][icons] page for the list of available icons.
 
@@ -70,7 +74,7 @@ Icon of the button when the list is empty. See [this][icons] page for the list o
 
 **Type:** [String][str]
 
-Default: `"Edit"`
+**Default:** `"Edit"`
 
 Label of the Edit button.
     
@@ -78,7 +82,7 @@ Label of the Edit button.
 
 **Type:** [String][str]
 
-Default: `"edit"`
+**Default:** `"edit"`
 
 Available Icons: see [this][icons] page
 
@@ -88,7 +92,7 @@ Icon of the button when the list is not empty.
 
 **Type:** [String][str]
 
-Default: `"Done"`
+**Default:** `"Done"`
 
 Label of the button when the list is in edit mode.
     
@@ -96,7 +100,7 @@ Label of the button when the list is in edit mode.
 
 **Type:** [String][str]
 
-Default: `"check"`
+**Default:** `"check"`
 
 Available Icons: see [this][icons] page
 
@@ -110,7 +114,7 @@ Optional data attributes that you can use to customize the listview.
 
 **Type:** [Boolean][bool]
 
-Default: `false`
+**Default:** `false`
 
 A boolean value indicating whether to show default `carat-r` icon for list items.
 
@@ -118,7 +122,7 @@ A boolean value indicating whether to show default `carat-r` icon for list items
 
 **Type:** [Boolean][bool]
 
-Default: `true`
+**Default:** `true`
 
 Indicating whether the list will be collapsed or not when initialized.
     
@@ -126,7 +130,7 @@ Indicating whether the list will be collapsed or not when initialized.
 
 **Type:** [String][str]
 
-Default: `"carat-r"`
+**Default:** `"carat-r"`
 
 Icon next to list title when the list is collapsed. See [this][icons] page for the list of available icons.
     
@@ -134,7 +138,7 @@ Icon next to list title when the list is collapsed. See [this][icons] page for t
 
 **Type:** [String][str]
 
-Default: `"carat-d"`
+**Default:** `"carat-d"`
 
 Icon next to list title when the list is expanded. See [this][icons] page for the list of available icons.
 
@@ -142,7 +146,7 @@ Icon next to list title when the list is expanded. See [this][icons] page for th
 
 **Type:** [Boolean][bool]
 
-Default: `false` 
+**Default:** `false` 
 
 Indicating whether the DOM has already been enhanced or not. If so, then all the required DOM structure along with relevant CSS classes and corresponding data attributes must be specified.
 
@@ -164,7 +168,7 @@ data-item-template="<h3><span id='fruitName'>%%</span></h3>"
 
 **Type:** [Boolean][bool]
 
-Default: `true` 
+**Default:** `true` 
 
 Indicates the button to insert the new list items in complex type.
 
@@ -172,7 +176,7 @@ Indicates the button to insert the new list items in complex type.
 
 **Type:** [Boolean][bool]
 
-Default: `true` 
+**Default:** `true` 
 
 Indicates the button to clear input fields in the form in complex type.
 
