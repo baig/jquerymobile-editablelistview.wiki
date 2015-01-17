@@ -1,34 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Attributes you *should* specify](#attributes-you-should-specify)
-  - [**`data-editable`**](#data-editable)
-  - [**`data-editable-type`**](#data-editable-type)
-  - [**`data-item-name`**](#data-item-name)
-  - [**`data-editable-form`**](#data-editable-form)
-  - [**`data-title`**](#data-title)
-  - [**`data-empty-title`**](#data-empty-title)
-  - [**`data-collapsed`**](#data-collapsed)
-  - [**`data-enhanced`**](#data-enhanced)
-- [Attributes only for *complex* type](#attributes-only-for-complex-type)
-  - [**`data-item-template`**](#data-item-template)
-    - [%%](#%%)
-  - [**`data-add-button`**](#data-add-button)
-  - [**`data-clear-button`**](#data-clear-button)
-- [Customizing icons and labels](#customizing-icons-and-labels)
-  - [**`data-item-icon`**](#data-item-icon)
-  - [**`data-add-label`**](#data-add-label)
-  - [**`data-add-icon`**](#data-add-icon)
-  - [**`data-edit-label`**](#data-edit-label)
-  - [**`data-edit-icon`**](#data-edit-icon)
-  - [**`data-done-label`**](#data-done-label)
-  - [**`data-done-icon`**](#data-done-icon)
-  - [**`data-collapsed-icon`**](#data-collapsed-icon)
-  - [**`data-expanded-icon`**](#data-expanded-icon)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 # Attributes you *should* specify
 
 ## **`data-editable`**
@@ -60,15 +29,7 @@ Indicates the type of the editable listview.
 **Default:** `""`
 
 The name of the variable to hold the value of input fields of the linked form.
-
-## **`data-editable-form`**
-
-**Type:** [String][str]
-
-**Default:** `""`
-
-ID of the form to be used for the complex type. This value is required if `data-editable-type` is `complex`.
-    
+ 
 ## **`data-title`**
 
 **Type:** [String][str]
@@ -106,6 +67,14 @@ Indicating whether the DOM has already been enhanced or not. If so, then all the
 # Attributes only for *complex* type
 
 Following data attributes can only be specified when `data-editable-type` is `"complex"`.
+
+## **`data-editable-form`**
+
+**Type:** [String][str]
+
+**Default:** `""`
+
+ID of the form to be used for the complex type. This value is required if `data-editable-type` is `complex`.
 
 ## **`data-item-template`**
 
