@@ -1,3 +1,34 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Attributes you *should* specify](#attributes-you-should-specify)
+  - [**`data-editable`**](#data-editable)
+  - [**`data-editable-type`**](#data-editable-type)
+  - [**`data-item-name`**](#data-item-name)
+  - [**`data-editable-form`**](#data-editable-form)
+  - [**`data-title`**](#data-title)
+  - [**`data-empty-title`**](#data-empty-title)
+  - [**`data-add-label`**](#data-add-label)
+  - [**`data-add-icon`**](#data-add-icon)
+  - [**`data-edit-label`**](#data-edit-label)
+  - [**`data-edit-icon`**](#data-edit-icon)
+  - [**`data-done-label`**](#data-done-label)
+  - [**`data-done-icon`**](#data-done-icon)
+- [Attributes you *can* specify](#attributes-you-can-specify)
+  - [**`data-item-icon`**](#data-item-icon)
+  - [**`data-collapsed`**](#data-collapsed)
+  - [**`data-collapsed-icon`**](#data-collapsed-icon)
+  - [**`data-expanded-icon`**](#data-expanded-icon)
+  - [**`data-enhanced`**](#data-enhanced)
+- [Attributes only for *complex* type](#attributes-only-for-complex-type)
+  - [**`data-item-template`**](#data-item-template)
+    - [%%](#%%)
+  - [**`data-add-button`**](#data-add-button)
+  - [**`data-clear-button`**](#data-clear-button)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Attributes you *should* specify
 
 ## **`data-editable`**
