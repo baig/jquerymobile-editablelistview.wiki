@@ -28,7 +28,7 @@ Indicates the type of the editable listview to initialize.
 
 **Default:** `""`
 
-The name of the variable to hold the value of input fields of the linked form.
+The name of the variable to hold the incoming value(s).
  
 ## **`data-title`**
 
