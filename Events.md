@@ -1,6 +1,6 @@
 ## __`change(event, data)`__
 
-Triggered when you come out of the Edit mode.
+Triggered when the listview comes out of the Edit mode.
  
 * **event:** [Event][event]
 
