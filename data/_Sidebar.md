@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 [data-editable](#data-editable)
 
 [data-editable-type]
