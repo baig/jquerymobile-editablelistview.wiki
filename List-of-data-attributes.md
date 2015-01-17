@@ -1,8 +1,9 @@
-# Editable Listview specific data attributes
+# Attributes you *should* specify
 
 ## **`data-editable`**
 
 Type: Boolean
+
 Default: `false`
 
 Required on the `ul` tag along with `data-role="listview"` for the list to be initialized as an [Editable Listview](http://baig.github.io/jquerymobile-editablelistview/).
@@ -10,7 +11,9 @@ Required on the `ul` tag along with `data-role="listview"` for the list to be in
 ## **`data-editable-type`**
 
 Type: String
+
 Default: `"simple"`
+
 Possible values: `"simple"` | `"complex"`
 
 Indicates the type of the editable listview.
@@ -19,47 +22,144 @@ Indicates the type of the editable listview.
 
 * Complex Editable Listview can have multiple values per list item and user is required to provide a custom form for entry of new list items.
 
+## **`data-item-name`**
+
+Type: String
+
+The name of the variable to hold the value of input fields of the linked form.
+
 ## **`data-editable-form`**
 
 Type: String
 
 ID of the form to be used for the complex type. This value is required if `data-editable-type` is `complex`.
     
-## **`data-title`**:
+## **`data-title`**
 
 Type: String
+
 Default: `"View list items"`
 
-Title of the list when the list has at least one item to show.
+Title of the list when it contains at least one item.
     
-5. **`data-empty-title`**: Title of the list when the lis tis empty. Default value is `No items to view`.
-    
-6. **`data-add-label`**: Label of the button when the list is empty. Default value is `Add`.
-    
-7. **`data-add-icon`**: Icon of the button when the list is empty. See [this](http://api.jquerymobile.com/icons/) page for the list of available icons. Default value is `plus`.
-    
-8. **`data-edit-label`**: Label of the Edit button. Default value is `Edit`.
-    
-9. **`data-edit-icon`**: Icon of the button when the list is not empty. See [this](http://api.jquerymobile.com/icons/) page for the list of available icons. Default value is `edit`.
+## **`data-empty-title`**
 
-10. **`data-done-label`**: Label of the button when the list is in edit mode. Default value is `Done`.
-    
-11. **`data-done-icon`**: Icon of the button when the list is in **edit** mode empty. See [this](http://api.jquerymobile.com/icons/) page for the list of available icons. Default value is `check`.
-    
-12. **`data-collapsed`**: A boolean value indicating whether the list will be collapsed or not when initialized. Default is "true"
-    
-13. **`data-collapsed-icon`**: Icon next to list title when the list is collapsed. See [this](http://api.jquerymobile.com/icons/) page for the list of available icons. Default value is `carat-r`.
-    
-14. **`data-expanded-icon`**: Icon next to list title when the list is expanded. See [this](http://api.jquerymobile.com/icons/) page for the list of available icons. Default value is `carat-d`.
-    
-15. **`data-enhanced`**: A boolean value indicating whether the DOM has already been enhanced or not. If so, then all the required DOM structure along with relevant CSS classes and corresponding data attributes must be present. Default value is `false`.
+Type: String
 
-16. **`data-item-name`**: The name of the variable to hold the value of input fields of the linked form.
+Default: `"No items to view"`
 
-17. **`data-item-icon`**: A boolean value indicating whether to show default `carat-r` icon for list items. Default value is `false`.
+Title of the list when it is empty.
+    
+## **`data-add-label`**
 
-18. **`data-item-template`**: HTML string to be used to render list item. Use `%%` as a placeholder for the value.
+Type: String
 
-19. **`data-add-button`**: Indicates the button to insert the new list items in complex type.
+Default: `"Add"`
 
-20. **`data-clear-button`**: Indicates the button to clear input fields in the form in complex type.
+Label of the button in the title header when the list is empty.
+    
+## **`data-add-icon`**
+
+Type: String
+
+Default: `"plus"`
+
+Icon of the button when the list is empty. See [this][icons] page for the list of available icons.
+
+## **`data-edit-label`**
+
+Type: String
+
+Default: `"Edit"`
+
+Label of the Edit button.
+    
+## **`data-edit-icon`**
+
+Type: String
+
+Default: `"edit"`
+
+Available Icons: see [this][icons] page
+
+Icon of the button when the list is not empty. 
+
+## **`data-done-label`**
+
+Type: String
+
+Default: `"Done"`
+
+Label of the button when the list is in edit mode.
+    
+## **`data-done-icon`**
+
+Type: String
+
+Default: `"check"`
+
+Available Icons: see [this][icons] page
+
+Icon of the button when the list is in **edit** mode empty. See [this](http://api.jquerymobile.com/icons/) page for the list of available icons.
+
+# Attributes you *can* specify
+
+Optional data attributes that you can use to customize the listview.
+
+## **`data-item-icon`**
+
+Type: Boolean
+
+Default: `false`
+
+A boolean value indicating whether to show default `carat-r` icon for list items.
+
+## **`data-collapsed`**
+
+Type: Boolean
+
+Default: `true`
+
+Indicating whether the list will be collapsed or not when initialized.
+    
+## **`data-collapsed-icon`**
+
+Type: String
+
+Default: `"carat-r"`
+
+Icon next to list title when the list is collapsed. See [this][icons] page for the list of available icons.
+    
+## **`data-expanded-icon`**
+
+Type: String
+
+Default: `"carat-d"`
+
+Icon next to list title when the list is expanded. See [this][icons] page for the list of available icons.
+
+## **`data-enhanced`**
+
+Type: Boolean
+
+Default: `false` 
+
+Indicating whether the DOM has already been enhanced or not. If so, then all the required DOM structure along with relevant CSS classes and corresponding data attributes must be specified.
+
+# Attributes only for *complex* type
+
+Following data attributes can only be specified when `data-editable-type` is `"complex"`.
+
+## **`data-item-template`**
+
+HTML string to be used to render list item. Use `%%` as a placeholder for the value.
+
+## **`data-add-button`**
+
+Indicates the button to insert the new list items in complex type.
+
+## **`data-clear-button`**
+
+Indicates the button to clear input fields in the form in complex type.
+
+[icons]: http://api.jquerymobile.com/icons/

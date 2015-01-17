@@ -14,7 +14,7 @@
    
    The data object associated with this event and contains the following information.
    
-   ```
+   ```javascript
     { 
         items: // all the items in the list (Array of Strings in case of simple type; Array of Objects in case of complex type),
         added: // items inserted in the current edit session (String in case of simple type; ),
