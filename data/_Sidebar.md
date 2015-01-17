@@ -4,6 +4,8 @@
 - [**`data-item-name`**](#data-item-name)
 - [**`data-title`**](#data-title)
 - [**`data-empty-title`**](#data-empty-title)
+
+[Attributes you *can* specify](#attributes-you-can-specify)
 - [**`data-collapsed`**](#data-collapsed)
 - [**`data-enhanced`**](#data-enhanced)
 
